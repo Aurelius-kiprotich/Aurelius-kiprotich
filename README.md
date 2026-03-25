@@ -1,7 +1,7 @@
 Hi there 👋 I'm Aurelius Kiprotich
 
 🎓 Computer Science Graduate
-💻 Former Full-Stack Web Developer
+💻 Full-Stack Web Developer
 📊 Currently focused on Data Science & Machine Learning
 
 I enjoy turning data into insights and building intelligent systems that solve real-world problems. With a background in web development, I bring strong software engineering practices into data science and machine learning workflows.
